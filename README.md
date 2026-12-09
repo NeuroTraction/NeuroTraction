@@ -1,2 +1,7 @@
 # NeuroTraction
-A privacy-respecting wellness webapp designed to help users work through task paralysis due to depression or during early recovery from addiction. Rather thasn push users to do big tasks with sustained effort, this app celebrates getting up for five minutes and doing ANYTHING rewarding. The idea is to add more value to the next llittle task...
+
+## The Theme Here:
+
+* Learning and Knowledge Management
+* Recovery and Wellness
+* Business and Productivity
